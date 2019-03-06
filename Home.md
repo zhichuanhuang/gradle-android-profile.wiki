@@ -10,6 +10,9 @@ export GRADLE_HOME
 export PATH=${PATH}:/Users/hzc/.gradle/wrapper/dists/gradle-4.1-all/bzyivzo6n839fup2jbap0tjew/gradle-4.1/bin
 
 使命令生效，执行命令：source .bash_profile
+
 gradle -version
+
 adb
+
 aapt -v
